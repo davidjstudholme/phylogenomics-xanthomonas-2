@@ -1,0 +1,10 @@
+file	measure	count
+xanthomonas_assm_accs.txt	accession_rows	157
+xanthomonas_assm_accs.txt	distinct_accessions	122
+genomes.txt	accession_rows	69
+genomes.txt	distinct_accessions	69
+ANI/query_list.txt	nonblank_paths	32
+ANI/ref_list.long.txt	nonblank_paths	36
+ANI/ref_list.txt	nonblank_paths	7
+phaME_output/test_all.fasttree	terminal_labels	70
+iTOL_output/newick-formatted_tree.txt	terminal_labels	70
