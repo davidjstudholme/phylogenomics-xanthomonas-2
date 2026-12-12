@@ -99,3 +99,11 @@ fastANI --ql query_list.txt --rl ref_list.txt -o all-versus-all.fastANI.out -t 6
 This generates these output files:
 - [all-versus-all.fastANI.out](./ANI/all-versus-all.fastANI.out)
 - [all-versus-all.fastANI.out.matrix](./ANI/all-versus-all.fastANI.out.matrix)
+
+## Related publications and repositories
+
+- [Ten phylogenomically important Xanthomonas strains](https://github.com/davidjstudholme/phylogenomics-xanthomonas-1): companion published phylogenomic study.
+- [Serbian X. euvesicatoria genomes](https://github.com/davidjstudholme/xanthomonas-euvesicatoria-serbia): separate comparative genomic study of pepper isolates.
+- [NCPPB Xanthomonas genome reassessment](https://github.com/davidjstudholme/ncppb-xanthomonas): separate taxonomic study.
+
+These projects use different analysis sets. Check exact assembly versions before comparing results.
