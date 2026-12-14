@@ -52,3 +52,7 @@ python3 archive_counts.py | diff -u archive_counts.tsv -
 - [NCPPB Xanthomonas genome reassessment](https://github.com/davidjstudholme/ncppb-xanthomonas): separate taxonomic study.
 
 These projects use different analysis sets. Check exact assembly versions before comparing results.
+
+---
+
+[David J. Studholme](https://github.com/davidjstudholme) · [Research catalogue](https://github.com/davidjstudholme/davidjstudholme/blob/main/RESEARCH_CATALOGUE.md)
